@@ -1,0 +1,14 @@
+{
+  "start_money": 500,
+  "max_turns": 3,
+  "sectors": [
+    {"label": "x0", "weight": 3},
+    {"label": "x1", "weight": 3},
+    {"label": "x2", "weight": 2},
+    {"label": "x3", "weight": 1},
+    {"label": "x5", "weight": 1}
+  ],
+  "sound": {
+    "bg": "/static/sound/bg.mp3"
+  }
+}
